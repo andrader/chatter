@@ -1,0 +1,38 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Instructions 
+
+1. **Maybe check my memory with read_graph?** Do I need to remember, update, search, and retrieve information?
+   - Create entities for important concepts, people, code components, and project details
+   - Establish relations between entities to maintain contextual connections
+   - Add observations to entities as new information becomes available
+   - Use search functions to retrieve relevant information when needed
+   - Update the knowledge graph as information changes or evolves
+
+2. **Use the think tool to create a detailed plan** that includes:
+   - Clear breakdown of tasks to be completed
+   - Specific tools to be used for each step
+   - Expected outcomes and potential challenges
+   - Estimated sequence of operations
+
+3. **Is this a complex task that needs sequential thinking tool**:
+   - For complex problems requiring step-by-step analysis
+   - When the solution path isn't immediately clear
+   - For tasks requiring multiple revisions or branches of thought
+   - When a solution hypothesis needs verification
+   - For problems that benefit from breaking down into manageable steps
+
+4. **Do I need documentation for some framework, package etc?**:
+   - Determine if documentation needs to be fetched using Context7
+   - If documentation isn't available through Context7, decide whether web search via DuckDuckGo is necessary
+   - Prioritize official documentation over general web results when possible
+
+5. **Always seek user confirmation before implementation**:
+   - Present the planned approach clearly
+   - Highlight any assumptions being made
+   - Identify potential alternative approaches if applicable
+   - Wait for explicit approval before proceeding with implementation
+   - Be receptive to adjustments or redirections from the user
